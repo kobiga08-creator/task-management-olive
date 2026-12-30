@@ -1,37 +1,61 @@
-# Task Management Application
+# Task Management App – Olive Theme
 
-Full-stack task manager built with React + Vite, Express, MongoDB, and JWT.
-
-## Requirements
-- Node.js and npm
-- MongoDB Community Server running locally, or a MongoDB Atlas connection string
-
-## 1. Backend setup
-Open a terminal in `backend`:
-```bash
-npm install
-```
-Copy `.env.example` to `.env` and update `JWT_SECRET` and `MONGO_URI`.
-Start MongoDB, then run:
-```bash
-npm run dev
-```
-Backend: http://localhost:5000
-
-## 2. Frontend setup
-Open a second terminal in `frontend`:
-```bash
-npm install
-npm run dev
-```
-Frontend: http://localhost:5173
+A full-stack Task Management Application built with React and Node.js, featuring a clean and modern White + Olive Green user interface.
 
 ## Features
-- Register and login with hashed passwords and JWT authentication
-- User-specific task access
-- Create, read, update, and delete tasks
-- Task status, priority, due date, search, and filters
-- Responsive layout
 
-## Notes
-The frontend stores the JWT in localStorage for this learning project. For production, consider secure httpOnly cookies, stricter validation, rate limiting, and deployment-specific CORS settings.
+- User Registration and Login
+- Secure Password Hashing
+- JWT Authentication
+- Add New Tasks
+- Edit Existing Tasks
+- Delete Tasks
+- Update Task Status
+- Task Priority Management
+- Due Date Management
+- Search Tasks
+- Filter Tasks by Status
+- Dashboard with Task Statistics
+- Responsive User Interface
+- SQLite Database Integration
+
+## Technologies Used
+
+**Frontend**
+- React.js
+- Vite
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+- SQLite
+- JWT Authentication
+- bcryptjs
+
+## Task Management Features
+
+Users can organize their work by creating tasks, setting priorities, choosing due dates, updating task status, and tracking their progress through the dashboard.
+
+## UI Theme
+
+- White Background
+- Olive Green Primary Color
+- Clean Dashboard Design
+- Responsive Layout
+
+## Project Purpose
+
+This project was developed to practice full-stack web development, REST API integration, authentication, database management, and responsive UI design.
+
+## Author
+
+**Kobiga**
+
+## GitHub Repository
+
+https://github.com/kobiga08-creator/task-management-olive
+
+---
+
+*Built with React, Node.js, Express and SQLite.*

@@ -48,6 +48,14 @@ Users can organize their work by creating tasks, setting priorities, choosing du
 
 This project was developed to practice full-stack web development, REST API integration, authentication, database management, and responsive UI design.
 
+## Run Locally
+
+Backend: `http://localhost:5000`
+
+Frontend: `http://localhost:5173`
+
+Run `npm install` and `npm start` in backend, then `npm install` and `npm run dev` in frontend.
+
 ## Author
 
 **Kobiga**
